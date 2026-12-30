@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velix Client</title>
+<body style="font-family:sans-serif;text-align:center;padding-top:60px">
+<h2>Velix Client</h2>
+<p>Đang quay lại app… / Returning to the app…</p>
+<p><a id="go">Bấm vào đây nếu không tự chuyển / Click here</a></p>
+<script>
+var u="http://127.0.0.1:25585/ely"+location.search;
+document.getElementById("go").href=u;
+if(location.search)location.replace(u);
+</script>
